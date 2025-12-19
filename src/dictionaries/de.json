@@ -1,0 +1,113 @@
+{
+  "navigation": {
+    "home": "Startseite",
+    "menu_categories": {
+      "pdf": {
+        "label": "PDF-Tools",
+        "items": {
+          "pdf_to_img": {
+            "title": "PDF in Bild umwandeln",
+            "desc": "Seiten als hochwertige JPGs extrahieren."
+          },
+          "img_to_pdf": {
+            "title": "Bild in PDF umwandeln",
+            "desc": "Fotos zu einer einzigen PDF zusammenführen."
+          },
+          "compress_pdf": {
+            "title": "PDF komprimieren",
+            "desc": "Dateigröße ohne Qualitätsverlust reduzieren."
+          }
+        }
+      },
+      "image": {
+        "label": "Bild-Tools",
+        "items": {
+          "resize_img": {
+            "title": "Bildgröße ändern",
+            "desc": "Abmessungen sofort anpassen."
+          },
+          "convert_img": {
+            "title": "Bildformat konvertieren",
+            "desc": "Zwischen JPG, PNG und WebP wechseln."
+          }
+        }
+      },
+      "converters": {
+        "label": "Konverter",
+        "items": {
+          "csv_to_excel": {
+            "title": "CSV in Excel umwandeln",
+            "desc": "Tabellen einfach konvertieren."
+          },
+          "excel_to_pdf": {
+            "title": "Excel in PDF umwandeln",
+            "desc": "Tabellen druckfertig machen."
+          }
+        }
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Verwalte deine Dateien weltweit",
+      "subtitle": "Die vertrauenswürdigsten PDF-Tools. Dateien in Sekunden konvertieren, bearbeiten und komprimieren.",
+      "cta": "Alle Tools anzeigen"
+    },
+    "tools_section": {
+      "title": "Beliebteste Tools",
+      "description": "Alles, was du für deine Dokumente brauchst."
+    },
+    "features": {
+      "secure_title": "100% Sicher",
+      "secure_desc": "Dateien werden automatisch nach 1 Stunde gelöscht.",
+      "fast_title": "Blitzschnell",
+      "fast_desc": "Die Verarbeitung erfolgt sofort in der Cloud.",
+      "device_title": "Auf jedem Gerät",
+      "device_desc": "Funktioniert auf Mac, Windows, iPhone und Android."
+    },
+    "faq": {
+      "title": "Häufig gestellte Fragen",
+      "q1": "Ist dieser Service kostenlos?",
+      "a1": "Ja, unsere Basis-Tools kannst du vollkommen kostenlos und ohne Konto nutzen.",
+      "q2": "Ist es sicher, meine privaten Dokumente hochzuladen?",
+      "a2": "Absolut. Wir verwenden SSL-Verschlüsselung und löschen alle Dateien nach der Verarbeitung automatisch.",
+      "q3": "Kann ich das auf dem Handy nutzen?",
+      "a3": "Ja, unsere Seite ist vollständig responsiv und funktioniert auf allen iOS- und Android-Geräten."
+    },
+    "tools": {
+      "pdf_to_img_desc": "Extrahiere hochwertige Bilder aus deinen PDF-Seiten.",
+      "img_to_pdf_desc": "Führe deine Fotos zu einem einzigen PDF-Dokument zusammen.",
+      "compress_desc": "Dateigröße mit bester Qualität reduzieren."
+    }
+  },
+  "pdf_to_img": {
+    "title": "PDF in Bild umwandeln",
+    "description": "Lade dein PDF hoch und erhalte sofort hochwertige Bilder.",
+    "upload_button": "PDF hochladen",
+    "seo_title": "Kostenloser PDF-zu-Bild-Konverter – Schnell & Sicher",
+    "seo_desc": "PDF-Seiten kostenlos in JPG oder PNG umwandeln. Keine Registrierung erforderlich.",
+    "steps": {
+      "step_1_title": "1. PDF hochladen",
+      "step_1_desc": "Wähle deine Datei von deinem Gerät oder ziehe sie ins Upload-Feld.",
+      "step_2_title": "2. Sofort konvertieren",
+      "step_2_desc": "Unsere leistungsstarken Cloud-Server konvertieren deine PDF-Seiten in Sekunden.",
+      "step_3_title": "3. Herunterladen",
+      "step_3_desc": "Speichere die hochwertigen Bilder direkt als JPG oder PNG."
+    }
+  },
+  "img_to_pdf": {
+    "title": "Bilder in PDF umwandeln",
+    "description": "Kombiniere JPG, PNG, BMP und GIF zu einem einzigen PDF-Dokument.",
+    "upload_button": "Bilder auswählen",
+    "seo_title": "JPG-zu-PDF-Konverter – Fotos kostenlos zu PDF zusammenführen",
+    "seo_desc": "Bilder online in ein PDF-Dokument umwandeln. Unterstützt JPG, PNG und mehr. Schnell & kostenlos.",
+    "steps": {
+      "step_1_title": "1. Bilder auswählen",
+      "step_1_desc": "Lade ein oder mehrere Bilder von deinem Computer oder Smartphone hoch.",
+      "step_2_title": "2. Anpassen",
+      "step_2_desc": "Reihenfolge, Ausrichtung und Ränder deiner Bilder bearbeiten.",
+      "step_3_title": "3. PDF erstellen",
+      "step_3_desc": "Lade dein neues PDF-Dokument mit allen Fotos herunter."
+    }
+  }
+}

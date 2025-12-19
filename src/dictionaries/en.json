@@ -1,0 +1,113 @@
+{
+  "navigation": {
+    "home": "Home",
+    "menu_categories": {
+      "pdf": {
+        "label": "PDF Tools",
+        "items": {
+          "pdf_to_img": {
+            "title": "PDF to Image",
+            "desc": "Extract pages as high-quality JPGs."
+          },
+          "img_to_pdf": {
+            "title": "Image to PDF",
+            "desc": "Combine photos into a single PDF."
+          },
+          "compress_pdf": {
+            "title": "Compress PDF",
+            "desc": "Reduce file size without losing quality."
+          }
+        }
+      },
+      "image": {
+        "label": "Image Tools",
+        "items": {
+          "resize_img": {
+            "title": "Resize Image",
+            "desc": "Change dimensions instantly."
+          },
+          "convert_img": {
+            "title": "Convert Image",
+            "desc": "Switch between JPG, PNG, and WebP."
+          }
+        }
+      },
+      "converters": {
+        "label": "Converters",
+        "items": {
+          "csv_to_excel": {
+            "title": "CSV to Excel",
+            "desc": "Convert spreadsheets easily."
+          },
+          "excel_to_pdf": {
+            "title": "Excel to PDF",
+            "desc": "Make spreadsheets printable."
+          }
+        }
+      }
+    }
+  },
+  "home": {
+    "hero": {
+      "title": "Manage your files worldwide",
+      "subtitle": "The most trusted PDF tools. Convert, edit, and compress files in seconds.",
+      "cta": "See all tools"
+    },
+    "tools_section": {
+      "title": "Most Popular Tools",
+      "description": "Everything you need for your documents."
+    },
+    "features": {
+      "secure_title": "100% Secure",
+      "secure_desc": "Files are automatically deleted after 1 hour.",
+      "fast_title": "Lightning Fast",
+      "fast_desc": "Processing happens instantly in the cloud.",
+      "device_title": "Any Device",
+      "device_desc": "Works on Mac, Windows, iPhone, and Android."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "q1": "Is this service free?",
+      "a1": "Yes, our basic tools are completely free to use without an account.",
+      "q2": "Is it safe to upload my private documents?",
+      "a2": "Absolutely. We use SSL encryption and automatically delete all files after processing.",
+      "q3": "Can I use this on mobile?",
+      "a3": "Yes, our site is fully responsive and works on all iOS and Android devices."
+    },
+    "tools": {
+      "pdf_to_img_desc": "Extract high-quality images from your PDF pages.",
+      "img_to_pdf_desc": "Combine your photos into a single PDF document.",
+      "compress_desc": "Reduce the file size with the best quality."
+    }
+  },
+  "pdf_to_img": {
+    "title": "Convert PDF to Image",
+    "description": "Upload your PDF and instantly get high-quality images.",
+    "upload_button": "Upload PDF",
+    "seo_title": "Free PDF to Image Converter - Fast & Secure",
+    "seo_desc": "Convert PDF pages to JPG or PNG for free. No registration required.",
+    "steps": {
+      "step_1_title": "1. Upload PDF",
+      "step_1_desc": "Select your file from your device or drag it into the field.",
+      "step_2_title": "2. Convert Instantly",
+      "step_2_desc": "Our powerful cloud servers convert your PDF pages in seconds.",
+      "step_3_title": "3. Download",
+      "step_3_desc": "Save the high-quality images directly as JPG or PNG to your device."
+    }
+ },
+ "img_to_pdf": {
+    "title": "Convert Images to PDF",
+    "description": "Combine JPG, PNG, BMP, and GIF images into a single PDF document.",
+    "upload_button": "Select Images",
+    "seo_title": "JPG to PDF Converter - Merge Photos to PDF Free",
+    "seo_desc": "Turn your images into a PDF document online. Supports JPG, PNG, and more. Fast & Free.",
+    "steps": {
+      "step_1_title": "1. Select Images",
+      "step_1_desc": "Upload one or multiple images from your computer or mobile.",
+      "step_2_title": "2. Customize",
+      "step_2_desc": "Adjust the order, orientation, and margins of your images.",
+      "step_3_title": "3. Create PDF",
+      "step_3_desc": "Download your new PDF document containing all your photos."
+    }
+  }
+}

@@ -1,0 +1,12 @@
+export default function robots() {
+  const baseUrl = 'https://your-site.com'; // Change this to your real domain later
+
+  return {
+    rules: {
+      userAgent: '*',
+      allow: '/',
+      disallow: '/private/', // Block admin or private routes here
+    },
+    sitemap: `${baseUrl}/sitemap.xml`,
+  }
+}
